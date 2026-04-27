@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local secrets / env
+.env
+.env.local
+
+# Generated demo data — re-create with `python -m src.cli setup 64317`.
+# Also avoids any redistribution concerns for the source text.
+data/raw/*.txt
+data/markdown/*.md
+data/index/*.json
+data/index/*.pkl
+data/index/*.log
+
+# Third-party code: cloned separately by the setup instructions in README.md
+# so that users always get the latest upstream version.
+third_party/PageIndex/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+# Project-level dependencies (PageIndex's own requirements live in third_party/PageIndex/requirements.txt)
+litellm==1.83.7
+python-dotenv==1.2.2
+pyyaml==6.0.2
+PyPDF2==3.0.1
+pymupdf==1.26.4
+
+requests
+numpy
+sentence-transformers
